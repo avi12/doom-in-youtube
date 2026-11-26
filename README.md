@@ -45,17 +45,17 @@ For the projection algorithm, the stage-rect stream and the CSP handling, see [`
 ## Develop
 
 ```bash
-pnpm install
-pnpm ext:dev        # WXT dev server with HMR (Chrome)
-pnpm ext:dev:edge   # ...on Edge
+bun install
+bun run ext:dev        # WXT dev server with HMR (Chrome)
+bun run ext:dev:edge   # ...on Edge
 ```
 
 Then load the extension from the dev server, open `youtube.com`, and click the toolbar icon.
 
 ```bash
-pnpm lint    # oxlint (type-aware), --fix
-pnpm check   # tsgo --noEmit
-pnpm ext:build
+bun run lint    # oxlint (type-aware), --fix
+bun run check   # tsgo --noEmit
+bun run ext:build
 ```
 
 ## License

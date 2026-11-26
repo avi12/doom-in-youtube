@@ -4,7 +4,7 @@
 
 ## Checklist
 
-- [ ] `pnpm lint` passes
-- [ ] `pnpm check` passes
-- [ ] `pnpm ext:build` passes
+- [ ] `bun run lint` passes
+- [ ] `bun run check` passes
+- [ ] `bun run ext:build` passes
 - [ ] Verified in a real browser on youtube.com
